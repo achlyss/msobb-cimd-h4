@@ -1,0 +1,1 @@
+{"client_id":"https://raw.githubusercontent.com/achlyss/msobb-cimd-h4/main/client-metadata.json","client_name":"MSOBB CIMD H4","client_uri":"https://github.com/achlyss/msobb-cimd-h4","redirect_uris":["http://localhost:8765/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
